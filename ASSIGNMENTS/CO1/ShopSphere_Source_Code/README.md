@@ -1,4 +1,4 @@
-# ShopSphere Scalability Audit (CSA06 CO1)
+# ShopSphere Scalability Audit (CSA0607 CO1)
 PARVEEN (192462005)
 
 Needs Python 3.8 or newer. No extra packages.
